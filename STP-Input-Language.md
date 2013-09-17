@@ -45,15 +45,15 @@ The Bit-vector implementation in STP supports a very large number of functions a
 
 **The word level functions are:**
 
-| Name           | Symbol       | Example                        |
-| -------------- | ------------ | ------------------------------ |
-| Concatenation  | `concat`     | `(concat (_ bv0 16) x)`        |
-| Extraction     | `extract`    | `((_ extract 7 0) o277135888)` |
-| Left shift     | `bvlshl`     | `(bvlshl x y)`                 |
-| Right shift    | `bvlshr`     | `(bvlshr x y)`                 |
-| Sign extension | `sign_extend | `((_ sign_extend 24) x)`       |
-| Array read     | `select`     | `(select e829 v817)`           |
-| Array write    | `store`      | `(store a x y)`                |
+| Name           | Symbol        | Example                        |
+| -------------- | ------------- | ------------------------------ |
+| Concatenation  | `concat`      | `(concat (_ bv0 16) x)`        |
+| Extraction     | `extract`     | `((_ extract 7 0) o277135888)` |
+| Left shift     | `bvlshl`      | `(bvlshl x y)`                 |
+| Right shift    | `bvlshr`      | `(bvlshr x y)`                 |
+| Sign extension | `sign_extend` | `((_ sign_extend 24) x)`       |
+| Array read     | `select`      | `(select e829 v817)`           |
+| Array write    | `store`       | `(store a x y)`                |
 
 For extraction terms, say `((_ extract i j) t)`, *n* > *i* >= *j* >= 0, where *n* is the length of *t*.
 
