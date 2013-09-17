@@ -119,15 +119,15 @@ The Bit-vector implementation in STP supports a very large number of functions a
 
 **The word level functions are:**
 
-| Name           | Symbol       | Example                        |
-| -------------- | ------------ | ------------------------------ |
-| Concatenation  | `@`          | `t1@t2@...@tm`                 |
-| Extraction     | `[i:j]`      | `x[31:26]`                     |
-| Left shift     | `<<`         | `0bin0011 << 3 = 0bin0011000`  |
-| Right shift    | `>>`         | `0bin1000 >> 3 = 0bin0001`     |
-| Sign extension | `BVSX(bv, n) | `BVSX(0bin100, 5) = 0bin11100` |
-| Array read     | `[index]`    | `x_arr[t1]`                    |
-| Array write    | `WITH`       | `x_arr WITH [index] := value`  |
+| Name           | Symbol        | Example                        |
+| -------------- | ------------- | ------------------------------ |
+| Concatenation  | `@`           | `t1@t2@...@tm`                 |
+| Extraction     | `[i:j]`       | `x[31:26]`                     |
+| Left shift     | `<<`          | `0bin0011 << 3 = 0bin0011000`  |
+| Right shift    | `>>`          | `0bin1000 >> 3 = 0bin0001`     |
+| Sign extension | `BVSX(bv, n)` | `BVSX(0bin100, 5) = 0bin11100` |
+| Array read     | `[index]`     | `x_arr[t1]`                    |
+| Array write    | `WITH`        | `x_arr WITH [index] := value`  |
 
 For extraction terms, say `((_ extract i j) t)`, *n* > *i* >= *j* >= 0, where *n* is the length of *t*.
 
