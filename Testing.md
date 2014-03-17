@@ -45,15 +45,36 @@ To attempt to run all tests from the build directory (assuming you are using the
 ```
 $ make check
 ```
-
 Note if any tests fail other test suites will not execute (unless you pass the ``-i`` flag to make).
 
+## Notes for Query file tests
+
+When using the ``lit`` tool to run query file tests it is possible to pass various handy parameters.
+
+```
+$ lit --param=solver=/path/to/solver .
+```
+
+This will change the solver from STP to a solver of your choice
+
+```
+$ lit --param=solver_params="-flag1 -flag2 -flag3" .
+```
+
+This will pass additional flags to the solver
 ## Individual test suites
 
 ### Query file tests
 To run the query file tests run
 ```
 $ make query-file-tests
+```
+
+to run directly using ``lit`` run
+
+```
+$ cd /path/to/stp/build/
+$ lit tests/query-files
 ```
 
 ### C API tests
