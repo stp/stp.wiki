@@ -34,7 +34,7 @@ At the time of writing the following options are available
 * ``ENABLE_TESTING`` - If enabled other testing options will be available
 * ``LIT_TOOL`` - Path to the ``lit`` executable (you shouldn't need to modify this normally)
 * ``TEST_APIS`` - If enabled the tests available under ``tests/api`` will become available.
-* ``TEST_C_API`` - If enabled the C API tests will be available for building/testing.
+* ``TEST_C_API`` - If enabled the C API unit tests will be available for building/testing.
 * ``TEST_QUERY_FILES`` - If enabled the query file tests will be available for testing.
 * ``USE_VALGRIND`` - If enabled Valgrind will be used for unit tests.
 
