@@ -33,6 +33,7 @@ At the time of writing the following options are available
 
 * ``ENABLE_TESTING`` - If enabled other testing options will be available
 * ``LIT_TOOL`` - Path to the ``lit`` executable (you shouldn't need to modify this normally)
+* ``PYTHON_EXECUTABLE`` - Path to the python executable to use for testing programs. If you used ``virtualenv`` to install ``lit`` you should ensure that this CMake variable is set to the path to the ``virtualenv`` python executable. This will happen automatically if you used the virtualenv ``activate`` script before configuring.
 * ``TEST_APIS`` - If enabled the tests available under ``tests/api`` will become available.
 * ``TEST_C_API`` - If enabled the C API unit tests will be available for building/testing.
 * ``TEST_QUERY_FILES`` - If enabled the query file tests will be available for testing.
