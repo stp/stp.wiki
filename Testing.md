@@ -20,7 +20,40 @@ Now you need to install the lit tool which is available from [PyPi](https://pypi
 $ pip install lit
 ```
 
-If you don't have root access to your machine you could use the [virtualenv](http://www.virtualenv.org/en/latest/) tool to install lit in a local python environment.
+## Installing lit without root access
+
+If you don't have root access to your machine you can use the [virtualenv](http://www.virtualenv.org/en/latest/) tool to install lit in a local python environment.
+
+```
+$ cd /path/to/put/your/virtual_environment
+$ virtualenv venv
+Using base prefix '/usr'
+New python executable in venv/bin/python3
+Also creating executable in venv/bin/python
+Installing setuptools, pip...done.
+$ . venv/bin/activate
+(venv) $ pip install lit
+Downloading/unpacking lit
+  Downloading lit-0.3.0.tar.gz (45kB): 45kB downloaded
+...                                                                                                                                  
+Successfully installed lit                                                                                                                                                                                         
+Cleaning up...
+(venv) $
+```
+
+Note how the shell prompt changes when the ``venv/bin/activate`` script is executed from your shell. This is a hint that you are now using the python virtual environment named ``venv``
+
+Note if you do this you need to make sure CMake is aware that you want to use the python executable in your virtual environment and not the system python executable.
+
+If you have never executed CMake previously then if you run it from a shell where you have activated your virtual environemt (i.e. ``venv/bin/activate``) then when CMake is configuring it will detect your virtual environment python executable.
+
+If you have executed CMake previously (e.g. because you have already built STP perhaps with testing disabled) then in a shell with your python virtual environment enabled you should run ``make edit_cache`` from the STP build directory root (``ninja edit_cache`` for ninja) and then do one of the following
+
+* Delete the ``PYTHON_EXECUTABLE`` cache variable and then configure. If all goes well you will see the ``PYTHON_EXECUTABLE`` reappear set to the full path to your virtual environment python executable. Once you have configured successfully you should regenerate the build system (i.e. press the generate button).
+
+OR
+
+* Set the ``PYTHON_EXECUTABLE`` cache variable manually to the path to your virtual environment python executable and then configure and generate.
 
 ## CMake options
 
