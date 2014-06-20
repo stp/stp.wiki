@@ -20,6 +20,8 @@ Now you need to install the lit tool which is available from [PyPi](https://pypi
 $ pip install lit
 ```
 
+Note that for Ubuntu 14.04 you need install the `python-stdeb` package, fix the URL in `/usr/bin/pypi-install` to `https://pypi.python.org/pypi` and then execute `sudo pypi-install lit`.
+
 ## Installing lit without root access
 
 If you don't have root access to your machine you can use the [virtualenv](http://www.virtualenv.org/en/latest/) tool to install lit in a local python environment.
@@ -145,4 +147,3 @@ You should take a look the existing tests and at the [lit](http://llvm.org/docs/
 ## Unit tests
 
 You should take a look at some existing testsand read the [GoogleTest documentation](https://code.google.com/p/googletest/wiki/Documentation).
-
