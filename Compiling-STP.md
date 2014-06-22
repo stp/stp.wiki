@@ -1,5 +1,3 @@
-## Compiling STP
-
 Prerequisites:
 * cmake
 * recent version of a C++ and C compiler such as gcc and g++
