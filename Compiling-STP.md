@@ -1,12 +1,18 @@
-Prerequisites:
-* cmake
+Packages are available at the [Ubuntu PPA](https://launchpad.net/~simple-theorem-prover/+archive/ubuntu/ppa/+packages). For building or using the re-built package you will need:
+
+* cmake (>= 2.8.8)
 * recent version of a C++ and C compiler such as gcc and g++
-* boost program_options libraries and development headers
+* boost library's 'program options'
+* boost library's 'system'
+* bison
+* flex
+* perl
+* python
 * in case you want to run tests, see [this](https://github.com/stp/stp/wiki/Testing) wiki page
 
 If you are using Debian or a derivative Linux system such as Ubuntu, you can try:
 ```
-$ sudo apt-get install cmake gcc g++ libboost-all-dev
+$ sudo apt-get install cmake gcc g++ libboost-all-dev bison flex python perl
 ```
 
 Quick build&install:
