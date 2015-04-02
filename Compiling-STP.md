@@ -26,11 +26,6 @@ $ make
 $ sudo make install
 ```
 
-### Usage
-```
-stp myproblem.cvc
-```
-
 ## Compiling with CryptoMiniSat4
 
 * Get CryptoMiniSat4 from [github](https://github.com/msoos/cryptominisat) and build it
@@ -39,5 +34,5 @@ stp myproblem.cvc
 
 ### Usage
 ```
-stp --cryptominisat4 myproblem.cvc
+stp myproblem.cvc
 ```
