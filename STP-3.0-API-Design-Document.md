@@ -66,17 +66,33 @@ a common way to specify signedness. Possibilities:
 4. Pass in a signedness flag as the first argument. Provide an enum declaring
    `Signed` and `Unsigned`.
 
+### Memory Management
+
+**Problem area.** Ideally, we could use a reference counting method. Creating an Expr would initialize it with a reference count of 1; releasing it would decrement the reference count and destroy the underlying object if the reference count reaches 0.
+
+However, suppose we have `Z = Or(Not(P), Q)`. When we construct the Expr `Not(P)`, it would reasonably start with a reference count of 1. But then when we create the `Or()` Expr, we would increment `Not(P)`'s reference count to 2, even though there is really only one surviving reference to it. If we release `Z`, then `Not(P)` will not be deallocated as we want.
+
+So then we might start every Expr with a reference count of zero. This solves the case for the operands but the outermost Expr will remain with a reference count of zero. Maybe that's desirable? Should there be a `Retain()` function to increment the reference count? In what cases would it be used?
 
 ## Solvers
 
-TBD...
+### Naming
+
+Functions related to solvers will start with the `Solver` prefix.
+
+### Example
 
 ```c
 Solver s = SolverCreate();
-SetOption(s, "division_total", true);
-Assert(s, e);
+SolverSetTimeout(s, 2.0);
+SolverSetFlag(s, "division_total", true); // for boolean settings
+SolverAssert(s, Not(p));
+```
 
-Model *m = Query(s, False);
+### Querying
+
+```c
+Answer a = SolverQuery(s, False);
 ```
 
 
