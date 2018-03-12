@@ -1,1 +1,10 @@
-STP is an efficient decision procedure for the validity (or satisfiability) of formulas from a quantifier-free many-sorted theory of fixed-width bitvectors and (non-extensional) one-dimensional arrays. The functions in STP's input language include concatenation, extraction, left/right shift, sign-extension, unary minus, addition, multiplication, (signed) modulo/division, bitwise Boolean operations, if-then-else terms, and array reads and writes. The predicates in the language include equality and (signed) comparators between bitvector terms.
+Welcome to the wiki for [STP, the Simple Theorem Prover][stp]. This wiki is for STP *development*.
+
+* For issues or requesting support, please [file a bug][bug]
+* For end-user documentation, please check [Read the Docs]
+* For STP source code, see the [Code tab][dev]
+
+[stp]: https://stp.github.io/
+[dev]: https://github.com/stp/stp
+[bug]: https://github.com/stp/stp/issues/new
+[docs]: https://stp.readthedocs.org/
