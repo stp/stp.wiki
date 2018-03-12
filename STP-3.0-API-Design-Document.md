@@ -65,3 +65,26 @@ a common way to specify signedness. Possibilities:
 3. The above, with suffixes and instead of prefixes.
 4. Pass in a signedness flag as the first argument. Provide an enum declaring
    `Signed` and `Unsigned`.
+
+
+## Solvers
+
+TBD...
+
+```c
+Solver s = SolverCreate();
+SetOption(s, "division_total", true);
+Assert(s, e);
+
+Model *m = Query(s, False);
+```
+
+
+## Documentation
+
+The C header will be marked up using Doxygen. The documentation will be hosted on Read the Docs (#283).
+
+
+## Compatibility
+
+We can provide a compatibility header that provides some of the legacy C interface. However, this is a low priority goal. Users are encouraged to move to the new C API as soon as possible.
